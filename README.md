@@ -1,6 +1,6 @@
 # Naked singularities from smooth asymptotically flat vacuum initial data
 
-**Status:** complete proof draft with a verification record. Reviewed by AI models from two vendors, not peer reviewed. No Lean formalization.
+**Status:** complete proof with a verification record. Reviewed by AI models from two vendors, not peer reviewed. No Lean formalization.
 
 > Project difficulty: not rated yet on our [v2 scale](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md)
 
