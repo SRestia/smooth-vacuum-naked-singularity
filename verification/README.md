@@ -9,7 +9,7 @@
 
 | Place | Problem | Repair |
 | --- | --- | --- |
-| F13–F14 | The reference propagator for the pointwise bounds came from a divergence identity in which the balancing term was missing, so the quoted decay rate did not apply. | The identity is written for the balanced operator (F14.13). The additional sources are classified, and their linear same-packet parts are included in the operator $T$. |
+| F13–F14 | The reference propagator for the pointwise bounds came from a divergence identity in which the balancing term was missing, so the quoted decay rate did not apply. | The identity is written for the balanced operator (F14.13). The additional sources are classified, and their linear same-packet parts are included in the operator $`T`$. |
 | F12–F14 | Packets were assigned to charts by a sharp cut in their arrival time. The variation of the continuous density then has an interface term that was not accounted for. | The colours are refined by a smooth partition before the labels are chosen (F1.10). The variation is taken for the density of each colour (F12.26), (F12.27). |
 | F14.4 | An interpolation for single packets used more derivatives than were available. | Replaced by a direct localization argument (F14.7). |
 | G.5 | A theorem on characteristic initial value problems was quoted outside its hypotheses. | Replaced by a direct stability argument with an approximate solution and a correction. |
@@ -31,9 +31,9 @@ No review of the revised version reported a problem that affects the conclusion.
 
 An independent reader may want to start with the places where the margins are smallest or the argument is least standard.
 
-1. The terms near the frequency cutoff $L$ in F8–F10, where the gain is only a power $N^{-c\delta}$ with small $\delta$.
-2. The comparison of low-frequency states in F12. The smallest margin is $N^{-9.4\cdot10^{-7}}$, see (F12.23).
-3. The iteration for the pointwise bounds in F13. The operator $T$ gains only $N^{-1.9\cdot10^{-6}}$ in $L^2$, see (F13.15). This forces a very small $\delta$ and very large, but fixed, orders of differentiation.
+1. The terms near the frequency cutoff $`L`$ in F8–F10, where the gain is only a power $`N^{-c\delta}`$ with small $`\delta`$.
+2. The comparison of low-frequency states in F12. The smallest margin is $`N^{-9.4\cdot10^{-7}}`$, see (F12.23).
+3. The iteration for the pointwise bounds in F13. The operator $`T`$ gains only $`N^{-1.9\cdot10^{-6}}`$ in $`L^2`$, see (F13.15). This forces a very small $`\delta`$ and very large, but fixed, orders of differentiation.
 4. The angular cancellation in the cubic form at top order, uniformly in the ratio of frequencies, (F11.26).
 5. The cancellation by parity of the first-order correction to the stress–energy of a single packet, Sections F10.1 and F12.5.
 
@@ -47,10 +47,10 @@ An independent reader may want to start with the places where the margins are sm
 
 | Script | What it does |
 | --- | --- |
-| [`scripts/profile_shooting.py`](scripts/profile_shooting.py) | Solves the profile equations of Section A by shooting and follows the curve $E_0\to1$ on both sides of the cone. |
+| [`scripts/profile_shooting.py`](scripts/profile_shooting.py) | Solves the profile equations of Section A by shooting and follows the curve $`E_0\to1`$ on both sides of the cone. |
 | [`scripts/radial_rates.py`](scripts/radial_rates.py) | Symbolic computation of the ten radial rates in (D.2) from the linearised equations. |
 | [`scripts/collinear.py`](scripts/collinear.py) | Random tests of the second-order angular vanishing in Lemma F4.1, from the quadratic part of the Ricci tensor. |
-| [`scripts/single_packet.py`](scripts/single_packet.py) | Quadratic stress of one Gaussian packet on curved backgrounds. The error against null dust decreases like $w^2$, with no term of order $w$. |
+| [`scripts/single_packet.py`](scripts/single_packet.py) | Quadratic stress of one Gaussian packet on curved backgrounds. The error against null dust decreases like $`w^2`$, with no term of order $`w`$. |
 
 `single_packet.py` uses `packet_field.py`. The outputs are in the `.log` files next to the scripts. The scripts are sanity checks, not part of the proof.
 

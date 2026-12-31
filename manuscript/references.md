@@ -7,7 +7,7 @@
 - [Chr99] D. Christodoulou, *The instability of naked singularities in the gravitational collapse of a scalar field*, Ann. of Math. 149 (1999), 183–217.
 - [GS07] G. W. Gibbons, S. N. Solodukhin, *The geometry of small causal diamonds*, Phys. Lett. B 649 (2007), 317–324, arXiv:hep-th/0703098.
 - [HL24] C. Huneau, J. Luk, *Burnett's conjecture in generalized wave coordinates*, arXiv:2403.03470.
-- [HL25] C. Huneau, J. Luk, *High-frequency backreaction for the Einstein equations under $\mathbb U(1)$ symmetry: from Einstein-dust to Einstein–Vlasov*, arXiv:2506.21779.
+- [HL25] C. Huneau, J. Luk, *High-frequency backreaction for the Einstein equations under $`\mathbb U(1)`$ symmetry: from Einstein-dust to Einstein–Vlasov*, arXiv:2506.21779.
 - [HVZ20] D. Hilditch, J. A. Valiente Kroon, P. Zhao, *Improved existence for the characteristic initial value problem with the conformal Einstein field equations*, arXiv:2006.13757.
 - [LR20] J. Luk, I. Rodnianski, *High-frequency limits and null dust shell solutions in general relativity*, arXiv:2009.08968.
 - [MG02] J. M. Martín-García, C. Gundlach, *Self-similar spherically symmetric solutions of the massless Einstein–Vlasov system*, Phys. Rev. D 65 (2002), 084026, arXiv:gr-qc/0112009.

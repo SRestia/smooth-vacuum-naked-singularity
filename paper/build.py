@@ -9,11 +9,24 @@ M = D.parent/'manuscript'
 T = D/'tmp'
 T.mkdir(exist_ok=True)
 ORDER = ['00', 'A', 'B', 'C', 'D', 'E'] + [f'F{i:02d}' for i in range(1, 17)] + ['G', 'references']
-abstract = (M/'abstract.md').read_text('utf-8').strip()
+
+
+def plain(s):
+    """GitHub notation for formulas (```math blocks, $`...`$) back to $$...$$ and $...$ for pandoc."""
+    s=re.sub(r'^([ \t]*)```math\n(.*?)\n[ \t]*```$',lambda m:m.group(1)+'$$\n'+re.sub(r'(?<!\\)((?:\\\\)+) $',r'\1',m.group(2),flags=re.M)+'\n'+m.group(1)+'$$',s,flags=re.M|re.S)
+    s=re.sub(r'\$`(.+?)`\$',lambda m:'$'+m.group(1)+'$',s,flags=re.S)
+    s=re.sub(r'\\mathop\{\\mathrm\{([^{}]*)\}\}\\nolimits(?: (?=[A-Za-z ]))?',lambda m:r'\operatorname{'+m.group(1)+'}',s)
+    s=re.sub(r'\\qquad\\text\{\(([^{}]*)\)\}',lambda m:r'\tag{'+m.group(1)+'}',s)
+    s=re.sub(r'\\substack\{([^{}]*)\\\\([^{}]*)\}\\ \\substack\{([^{}]*)\\\\([^{}]*)\}',lambda m:r'\begin{smallmatrix}%s&%s\\%s&%s\end{smallmatrix}'%(m.group(1),m.group(3),m.group(2),m.group(4)),s)
+    s=re.sub(r'(?<!\\)\\[()]','$',s)
+    return s.replace('\\lt ','<').replace('\\gt ','>').replace('\\Vert ','\\|').replace('\\vert ','|')
+
+
+abstract = plain((M/'abstract.md').read_text('utf-8').strip())
 yaml = ('---\ntitle: |\n  '+TITLE+'\nauthor: |\n  Shuo Zhang^[Independent researcher. ORCID [0009-0001-3612-7703](https://orcid.org/0009-0001-3612-7703).'
         ' AI-assisted work; see the repository README for contributions.]\ndate: "'+DATE+'"\nabstract: |\n  '
         + abstract.replace('\n', '\n  ')+'\n---\n\n')
-body = '\n\n'.join((M/f'{k}.md').read_text('utf-8').strip() for k in ORDER)
+body = '\n\n'.join(plain((M/f'{k}.md').read_text('utf-8').strip()) for k in ORDER)
 body = re.sub(r'^# References$', '# References {-}', body, flags=re.M)
 # keep formulas that start with an environment inside display math
 body = re.sub(r'\$\$\n(\\begin)', r'$$\n{}\1', body)
