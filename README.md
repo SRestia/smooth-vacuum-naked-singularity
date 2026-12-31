@@ -1,8 +1,12 @@
-# Naked singularities from smooth asymptotically flat vacuum initial data
+# Naked singularities from smooth asymptotically flat vacuum initial data (Pure)
 
 **Status:** complete proof with a verification record. Reviewed by AI models from two vendors, not peer reviewed. No Lean formalization.
 
-> Project difficulty: not rated yet on our [v2 scale](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md)
+> [Project difficulty · v2](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md#收藏册怎样读)  **110.1 · 6-medium** (Claude 109.2, GPT 111.0)
+>
+> The score is 2.1 points above 108 and 3.9 below 114, outside the two-point boundary bands.
+
+We mark a solution **Pure** when our own original arguments resolve the central difficulty, the proof covers the full question, and our literature search found no earlier solution of the same scope.
 
 The paper gives a proof of the following statement for the Einstein vacuum equations in $3+1$ dimensions with zero cosmological constant.
 
