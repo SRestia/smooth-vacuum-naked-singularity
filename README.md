@@ -17,7 +17,7 @@ Strong asymptotic flatness and incompleteness of null infinity are taken from De
 - *New here:* one smooth vacuum solution that follows homothetic Einstein–Vlasov solutions on infinitely many scales, with parameters chosen so that the metric is $C^\infty$ at every positive scale, and the passage from it to smooth asymptotically flat Cauchy data.
 - *Not covered:* the result is an example. It does not address the genericity statement in weak cosmic censorship, extensions that are not globally hyperbolic, or blow-up of curvature along the receiving light rays.
 
-[Paper (PDF)](paper/smooth-vacuum-naked-singularity.pdf) · [Manuscript (Markdown, by section)](manuscript/) · [Chinese original](manuscript/zh/) · [Verification record](verification/README.md)
+[Zenodo (DOI 10.5281/zenodo.25821021)](https://doi.org/10.5281/zenodo.25821021) · [Paper (PDF)](paper/smooth-vacuum-naked-singularity.pdf) · [Manuscript (Markdown, by section)](manuscript/) · [Chinese original](manuscript/zh/) · [Verification record](verification/README.md)
 
 ## Outline
 
@@ -43,7 +43,7 @@ Reviews by AI models do not replace peer review. The proof is long and in places
 
 ## How to cite
 
-Shuo Zhang, *Naked singularities from smooth asymptotically flat vacuum initial data*, preprint, version 1.0, 31 December 2026. <https://github.com/SRestia/smooth-vacuum-naked-singularity>
+Shuo Zhang, *Naked singularities from smooth asymptotically flat vacuum initial data*, preprint, version 1.0, Zenodo, 2026. [doi:10.5281/zenodo.25821021](https://doi.org/10.5281/zenodo.25821021) (all versions: [doi:10.5281/zenodo.25821020](https://doi.org/10.5281/zenodo.25821020)).
 
 ## Building the PDF
 
