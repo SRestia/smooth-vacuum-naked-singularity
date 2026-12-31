@@ -1,0 +1,10 @@
+ss r= 2*a - q - 1  lead -4 -4*a 0  offdiag {}
+sy r= 1  lead -4 -4*a 0  offdiag {}
+st r= a - q/2  lead -4 -4*a 0  offdiag {}
+sp r= a - q/2  lead -4 -4*a 0  offdiag {}
+yy r= -2*a + q + 3  lead -4 -4*a 0  offdiag {}
+yt r= -a + q/2 + 2  lead -4 -4*a 0  offdiag {'sy': ((sin(2*theta)*tan(theta) + cos(2*theta) - 1)/(sin(theta)**2*tan(theta)), 0, 0, 0)}
+yp r= -a + q/2 + 2  lead -4 -4*a 0  offdiag {'tp': ((sin(2*theta)*tan(theta) + cos(2*theta) - 1)/(sin(theta)**2*tan(theta)), 0, 0, 0)}
+tt r= 1  lead -4 -4*a 0  offdiag {}
+tp r= 1  lead -4 -4*a 0  offdiag {}
+pp r= 1  lead -4 -4*a 0  offdiag {}

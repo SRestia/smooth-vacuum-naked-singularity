@@ -1,0 +1,9 @@
+  packet 0  |prediction|=0.419  error at N=1e3,1e4,1e5: 5.38e-03 5.35e-04 5.35e-05  power of w 2.004 2.000  |c1|/|c2|=3.4e-07
+  packet 1  |prediction|=0.248  error at N=1e3,1e4,1e5: 2.96e-03 2.95e-04 2.95e-05  power of w 2.002 2.000  |c1|/|c2|=3.8e-07
+  packet 2  |prediction|=0.569  error at N=1e3,1e4,1e5: 3.21e-03 3.21e-04 3.21e-05  power of w 2.000 2.000  |c1|/|c2|=8.1e-07
+  packet 3  |prediction|=0.730  error at N=1e3,1e4,1e5: 2.88e-03 2.88e-04 2.88e-05  power of w 2.001 2.000  |c1|/|c2|=1.2e-06
+  packet 4  |prediction|=2.926  error at N=1e3,1e4,1e5: 1.30e-02 1.30e-03 1.30e-04  power of w 2.002 2.000  |c1|/|c2|=1.0e-06
+  packet 5  |prediction|=2.185  error at N=1e3,1e4,1e5: 8.87e-03 8.85e-04 8.85e-05  power of w 2.002 2.000  |c1|/|c2|=1.1e-06
+  packet 6  |prediction|=1.079  error at N=1e3,1e4,1e5: 2.66e-03 2.66e-04 2.66e-05  power of w 2.002 2.000  |c1|/|c2|=1.9e-06
+  packet 7  |prediction|=0.418  error at N=1e3,1e4,1e5: 9.30e-03 9.23e-04 9.23e-05  power of w 2.006 2.001  |c1|/|c2|=2.5e-07
+pert range of powers 2.000 to 2.006 time 44.9

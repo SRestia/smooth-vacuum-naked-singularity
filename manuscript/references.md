@@ -1,0 +1,22 @@
+# References
+
+- [BS06] A. N. Bernal, M. Sánchez, *Further results on the smoothability of Cauchy hypersurfaces and Cauchy time functions*, Lett. Math. Phys. 77 (2006), 183–197, arXiv:gr-qc/0512095.
+- [Bur89] G. A. Burnett, *The high-frequency limit in general relativity*, J. Math. Phys. 30 (1989), 90–96.
+- [CCT14] A. Cabet, P. T. Chruściel, R. Tagne Wafo, *On the characteristic initial value problem for nonlinear symmetric hyperbolic systems, including Einstein equations*, arXiv:1406.3009.
+- [Chr94] D. Christodoulou, *Examples of naked singularity formation in the gravitational collapse of a scalar field*, Ann. of Math. 140 (1994), 607–653.
+- [Chr99] D. Christodoulou, *The instability of naked singularities in the gravitational collapse of a scalar field*, Ann. of Math. 149 (1999), 183–217.
+- [GS07] G. W. Gibbons, S. N. Solodukhin, *The geometry of small causal diamonds*, Phys. Lett. B 649 (2007), 317–324, arXiv:hep-th/0703098.
+- [HL24] C. Huneau, J. Luk, *Burnett's conjecture in generalized wave coordinates*, arXiv:2403.03470.
+- [HL25] C. Huneau, J. Luk, *High-frequency backreaction for the Einstein equations under $\mathbb U(1)$ symmetry: from Einstein-dust to Einstein–Vlasov*, arXiv:2506.21779.
+- [HVZ20] D. Hilditch, J. A. Valiente Kroon, P. Zhao, *Improved existence for the characteristic initial value problem with the conformal Einstein field equations*, arXiv:2006.13757.
+- [LR20] J. Luk, I. Rodnianski, *High-frequency limits and null dust shell solutions in general relativity*, arXiv:2009.08968.
+- [MG02] J. M. Martín-García, C. Gundlach, *Self-similar spherically symmetric solutions of the massless Einstein–Vlasov system*, Phys. Rev. D 65 (2002), 084026, arXiv:gr-qc/0112009.
+- [RRS98] G. Rein, A. D. Rendall, J. Schaeffer, *Critical collapse of collisionless matter: a numerical investigation*, Phys. Rev. D 58 (1998), 044007.
+- [RSR23] I. Rodnianski, Y. Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: the exterior solution*, Ann. of Math. 198 (2023), 231–391, arXiv:1912.08478.
+- [SR22] Y. Shlapentokh-Rothman, *Naked singularities for the Einstein vacuum equations: the interior solution*, arXiv:2204.09891.
+- [SR25] Y. Shlapentokh-Rothman, *Weak cosmic censorship, trapped surfaces, and naked singularities for the Einstein vacuum equations*, C. R. Mécanique 353 (2025), 379–410, doi:10.5802/crmeca.284.
+- [Tou22a] A. Touati, *Geometric optics approximation for the Einstein vacuum equations*, doi:10.1007/s00220-023-04790-x, arXiv:2206.12318.
+- [Tou22b] A. Touati, *High-frequency solutions to the constraint equations*, doi:10.1007/s00220-023-04715-8, arXiv:2206.13062.
+- [Tou25] A. Touati, *The reverse Burnett conjecture for null dusts*, Ann. PDE 11 (2025), 22, arXiv:2402.17530.
+- [Wen26] J. Wen, *Local vacuum realization of smooth massless Einstein–Vlasov metrics*, preprint, Zenodo 25726432 (2026).
+- [ZHV21] P. Zhao, D. Hilditch, J. A. Valiente Kroon, *The conformal Einstein field equations and the local extension of future null infinity*, doi:10.1063/5.0056969, arXiv:2104.14948.
